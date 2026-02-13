@@ -24,7 +24,7 @@ router.get("/:id/edit",isLoggedIn,isOwner, wrapAsync(ListingController.EditListi
 router.put("/:id", isLoggedIn,isOwner,ValidateListing, wrapAsync(ListingController.updateListing));
 
 //Delete Route
-router.delete("/:id",isLoggedIn,isOwner,wrapAsync(ListingController.deleteListing));
+router.delete("/:id",isLoggedIn ,isOwner,wrapAsync(ListingController.deleteListing));
 
 //Show Route 
 router.get("/:id", wrapAsync(ListingController.showListing));
